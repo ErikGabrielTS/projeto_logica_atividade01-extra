@@ -1,0 +1,60 @@
+body {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 24px;
+  font-size: 48px;
+}
+
+li {
+  list-style-type: disc;
+  margin-left: 32px;
+}
+
+.card-question {
+  width: 40vw;
+  background: gray;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  border-radius: 12px;
+  padding: 32px 24px;
+  margin: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn {
+  padding: 8px 16px;
+  background-color: aqua;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card-result {
+  background-color: aquamarine;
+  border-radius: 12px;
+  padding: 32px 24px;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  align-items: center;
+}
