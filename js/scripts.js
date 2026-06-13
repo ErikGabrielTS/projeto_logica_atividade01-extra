@@ -40,3 +40,34 @@ formData2.addEventListener("submit", (event) => {
   <h3>Resultado:</h3>
   <p>ACESSO ${acesso}.</p>`;
 });
+
+// Questão 3
+
+const formData3 = document.getElementById("form3");
+const resultDiv3 = document.getElementById("result3");
+
+formData3.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const form = new FormData(formData3);
+
+  const nomeProduto = form.get("produto");
+  const valorCompra = form.get("valor");
+  let valorVenda;
+
+  if (valorCompra < 10) {
+    valorVenda = valorCompra * 1.7;
+  } else if (valorCompra >= 10 && valorCompra < 30) {
+    valorVenda = valorCompra * 1.5;
+  } else if (valorCompra >= 30 && valorCompra < 50) {
+    valorVenda = valorCompra * 1.4;
+  } else {
+    valorVenda = valorCompra * 1.3;
+  }
+
+  resultDiv3.innerHTML = `
+  <h3>Resultado:</h3>
+  <p>Produto - ${nomeProduto}, Valor de venda - ${valorVenda
+    .toFixed(2)
+    .replace(".", ",")}.</p>`;
+});
